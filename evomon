@@ -1,0 +1,2 @@
+-- @z9yr
+loadstring(game:HttpGet("https://raw.githubusercontent.com/ajajaj23235-dot/zeys-evomon/refs/heads/main/script"))()
